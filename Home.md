@@ -2,10 +2,10 @@
 
 ## MangaSee123
 
-Samenvatting
+### Samenvatting
 Zoals je zult zien als je door de screenshots en hun resultaten bladert, lijkt het erop dat de website niet "goed" werkt. Als je de afbeeldingen eruit haalt, is er helemaal geen alt-tekst en als je JavaScript uitzet, staat alles uit omdat de website voor 90% op JavaScript draait. Alle inhoud verdwijnt waardoor het zeer ontoegankelijk wordt. Wat kleurenblindheid betreft, deze slaagt ook niet voor de test. Het heeft een algemeen resultaat van slechte prestaties.
 
-MangaSee123
+### MangaSee123
 Door de stappen voor een prestatietest te volgen, kunt u waardevolle inzichten verkrijgen in de prestaties van uw website en gebieden identificeren waarop u de laadsnelheid en toegankelijkheid kunt verbeteren voor een betere gebruikerservaring en inzicht voor geleidelijke verbetering; Dit is de praktijk waarbij een website wordt gebouwd die voor alle gebruikers functioneert, met extra functies voor gebruikers waarvoor Javascript is ingeschakeld.
 
 Voor deze tests hebben we MangaSee123 gekozen om een kijkje te nemen op hun website en hoe deze werkt.
@@ -17,11 +17,13 @@ Voor deze tests hebben we MangaSee123 gekozen om een kijkje te nemen op hun webs
 ### Desktop 
 <img src="https://github.com/KaanKalmi/S10-break-the-web/assets/144000125/86e2df12-1e2d-4627-a349-3668774f63f5" width=1080px>
 
-
 ## Afbeeldingen (Ilona)
 <img src="https://github.com/KaanKalmi/S10-break-the-web/assets/144000125/5f11e93f-4917-4e83-afb0-44cf56c860ef" width=1080px>
 
 ## Custom fonts/icon fonts (Kaan)
+<img src="https://github.com/KaanKalmi/S10-break-the-web/assets/144000125/2ac68fd9-f767-4b28-87dc-79ed11b3a510">
+
+Dit zijn de fonts die gebruikt worden, je ziet hieraan ook dat er veel fallback fonts zijn zodat je op (bijna) elk device een custom font hebt, als dit uit staat dan krijg je de normale fonts te zien zoals helvetica en arial.
 
 ## Kleur & kleurenblindheid (Anna-Kyra)
 ### Menu
