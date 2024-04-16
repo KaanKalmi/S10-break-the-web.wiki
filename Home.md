@@ -65,3 +65,6 @@ Over het algemeen zie je niet veel wanneer er door de website getabbed word. All
 <img src="https://github.com/KaanKalmi/S10-break-the-web/assets/144000125/fdb7f255-be09-4b12-a887-a1c41f16d6f8" width=1080px>
 
 ## Content/Ad blockers (Kaan)
+Als je adblockers uitzet, krijg je geen directe overvloed aan ads op de homepagina, die ziet er namelijk hetzelfde uit maar als je een manga uitkiest om te lezen krijg je het volgende te zien:
+
+<img src="https://github.com/KaanKalmi/S10-break-the-web/assets/144000125/a1f0a302-45b0-4828-a392-ac71d9127133" width=1080px>
