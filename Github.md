@@ -1,7 +1,5 @@
-## Samenvatting
-
 ## Performance test
-De performance test resultaten voor GitHub.com laten een sterke score van 97 zien voor desktop en een lagere score van 59 voor mobiel. Dit suggereert dat de desktopversie van de website goed geoptimaliseerd is voor prestaties, terwijl er ruimte is voor verbetering op mobiele apparaten. 
+De performance test resultaten voor [Github](https://github.com/) laten een sterke score van 97 zien voor desktop en een lagere score van 50 voor mobiel. Dit suggereert dat de desktopversie van de website goed geoptimaliseerd is voor prestaties, terwijl er ruimte is voor verbetering op mobiele apparaten. 
 
 Het benadrukt het belang van het optimaliseren van de mobiele gebruikerservaring om een goede performance op alle apparaten te garanderen, gezien het groeiende aantal mobiele gebruikers. Het is raadzaam om specifieke details van de testresultaten te analyseren en gerichte optimalisatiestrategieën toe te passen om de mobiele prestaties te verbeteren.
 
