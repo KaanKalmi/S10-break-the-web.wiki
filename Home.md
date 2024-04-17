@@ -3,12 +3,12 @@
 ## MangaSee123
 
 ### Samenvatting
-Zoals je zult zien als je door de screenshots en hun resultaten bladert, lijkt het erop dat de website niet "goed" werkt. Als je de afbeeldingen eruit haalt, is er helemaal geen alt-tekst en als je JavaScript uitzet, staat alles uit omdat de website voor 90% op JavaScript draait. Alle inhoud verdwijnt waardoor het zeer ontoegankelijk wordt. Wat kleurenblindheid betreft, deze slaagt ook niet voor de test. Het heeft een algemeen resultaat van slechte prestaties.
+Bij het bekijken van de screenshots en de bijbehorende resultaten wordt duidelijk dat de website niet goed functioneert. Er ontbreekt alt-tekst voor afbeeldingen en zonder JavaScript is de site vrijwel onbruikbaar, aangezien deze grotendeels afhankelijk is van JavaScript voor functionaliteit. Dit resulteert in een zeer ontoegankelijke ervaring, ook voor mensen met kleurenblindheid. Over het algemeen scoort de website slecht op prestaties.
 
 ### MangaSee123
-Door de stappen voor een prestatietest te volgen, kunt u waardevolle inzichten verkrijgen in de prestaties van uw website en gebieden identificeren waarop u de laadsnelheid en toegankelijkheid kunt verbeteren voor een betere gebruikerservaring en inzicht voor geleidelijke verbetering; Dit is de praktijk waarbij een website wordt gebouwd die voor alle gebruikers functioneert, met extra functies voor gebruikers waarvoor Javascript is ingeschakeld.
+Door prestatieteststappen te volgen, krijgt u waardevolle inzichten in de prestaties van uw website en kunt u gebieden identificeren waar de laadsnelheid en toegankelijkheid kunnen worden verbeterd voor een betere gebruikerservaring en geleidelijke verbetering. Dit omvat het bouwen van een website die functioneel is voor alle gebruikers, met extra functies voor degenen die JavaScript hebben ingeschakeld.
 
-Voor deze tests hebben we MangaSee123 gekozen om een kijkje te nemen op hun website en hoe deze werkt.
+Voor deze tests hebben we MangaSee123 geselecteerd om hun website te analyseren en te onderzoeken hoe deze functioneert.
 
 ## Performance test (Ilona)
 ### Mobile
