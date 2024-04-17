@@ -1,4 +1,4 @@
-### Samenvatting
+## Samenvatting
 Bij het bekijken van de screenshots en de bijbehorende resultaten wordt duidelijk dat de website niet goed functioneert. Er ontbreekt alt-tekst voor afbeeldingen en zonder JavaScript is de site vrijwel onbruikbaar, aangezien deze grotendeels afhankelijk is van JavaScript voor functionaliteit. Dit resulteert in een zeer ontoegankelijke ervaring, ook voor mensen met kleurenblindheid. Over het algemeen scoort de website slecht op prestaties.
 
 ### MangaSee123
