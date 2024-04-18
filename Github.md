@@ -20,3 +20,15 @@ Om de LCP te optimaliseren, zijn er verschillende strategieën die kunnen worden
 - Efficiënte bronnenlevering: Door gebruik te maken van caching, Content Delivery Networks (CDN's) en andere efficiënte bronnenleveringstechnieken kan de LCP worden verbeterd door de laadtijden van statische bronnen te verminderen.
 
 Door deze strategieën toe te passen, kan GitHub.com de LCP optimaliseren en zorgen voor een snellere en responsievere gebruikerservaring voor alle gebruikers, ongeacht het apparaat dat ze gebruiken.
+
+# Hoe kan je features uitzetten in de browser?
+
+- Voor JavaScript: Meestal kun je JavaScript uitschakelen via de instellingen van je browser. In Chrome kun je bijvoorbeeld naar de instellingen gaan, dan naar "Privacy en beveiliging" > "Site-instellingen" > "JavaScript" en daar JavaScript uitschakelen voor alle sites of specifieke sites.
+- Voor afbeeldingen: In Chrome kun je naar de instellingen gaan, dan naar "Privacy en beveiliging" > "Site-instellingen" > "Afbeeldingen" en daar afbeeldingen uitschakelen.
+- Voor caching of cookies: Ga naar de instellingen van je browser en zoek naar opties met betrekking tot caching en cookies. Meestal kun je deze in- of uitschakelen via privacy- of beveiligingsinstellingen.
+
+Na het uitzetten van 1 van de features doen wij opnieuw de performance test:
+Hierbij gebruiken wij de ingebouwde ontwikkelaarstools van je browser. 
+In Chrome kun je de ontwikkelaarstools openen door op F12 te drukken (of met de rechtermuisknop te klikken en "Inspecteren" te selecteren), en dan naar het tabblad "Lighthouse" te gaan. Hier kun je verschillende performance tests uitvoeren, zoals het meten van de laadtijd, het identificeren van ongebruikte JavaScript en het analyseren van de websiteprestaties. 
+
+Door een functie uit te schakelen en vervolgens een performance test uit te voeren, kun je de impact van die functie op de prestaties van de website beoordelen en mogelijke optimalisaties identificeren.
