@@ -32,3 +32,23 @@ Hierbij gebruiken wij de ingebouwde ontwikkelaarstools van je browser.
 In Chrome kun je de ontwikkelaarstools openen door op F12 te drukken (of met de rechtermuisknop te klikken en "Inspecteren" te selecteren), en dan naar het tabblad "Lighthouse" te gaan. Hier kun je verschillende performance tests uitvoeren, zoals het meten van de laadtijd, het identificeren van ongebruikte JavaScript en het analyseren van de websiteprestaties. 
 
 Door een functie uit te schakelen en vervolgens een performance test uit te voeren, kun je de impact van die functie op de prestaties van de website beoordelen en mogelijke optimalisaties identificeren.
+
+# Welke problemen kunnen features veroorzaken?
+Verschillende browserfuncties kunnen verschillende problemen veroorzaken met betrekking tot de prestaties van een website. Hier zijn enkele veelvoorkomende problemen die bepaalde functies kunnen veroorzaken:
+
+### JavaScript:
+- Overmatig gebruik van JavaScript of niet-geoptimaliseerde JavaScript-code kan de laadtijden van een website vertragen en de verwerkingssnelheid op de client-side verminderen.
+- Te veel scripts die synchroon worden geladen, kunnen de paginalaad vertragen omdat de browser moet wachten tot elk script is geladen en uitgevoerd voordat het doorgaat met het laden van de rest van de pagina.
+- Zware JavaScript-bibliotheken of frameworks kunnen de paginalaadtijd aanzienlijk vertragen, vooral op apparaten met beperkte middelen zoals mobiele apparaten.
+### Afbeeldingen:
+- Grote of niet-gecomprimeerde afbeeldingen kunnen de laadtijd van een pagina verlengen, vooral op langzame netwerkverbindingen of mobiele apparaten.
+Het laden van veel afbeeldingen tegelijkertijd zonder gebruik te maken van lazy loading kan de laadtijden van een pagina vertragen.
+### CSS:
+- Overmatig gebruik van CSS of niet-geoptimaliseerde CSS-regels kan de rendertijd van een pagina vertragen, vooral als de browser extra tijd nodig heeft om de CSS te berekenen en toe te passen.
+- Onnodige CSS-regels of stijldefinities voor niet-gerenderde elementen kunnen de laadtijd van een pagina verhogen omdat de browser onnodige stijlberekeningen moet uitvoeren.
+### Caching en cookies:
+- Onjuist gebruik van caching en cookies kan de prestaties van een website negatief beïnvloeden door extra overhead toe te voegen aan de netwerkverzoeken en de serverresponsen.
+- Te veel cookies of grote cookies kunnen de netwerkprestaties vertragen en de algehele laadtijden van de website beïnvloeden.
+### Netwerkverzoeken:
+- Te veel netwerkverzoeken naar externe bronnen, zoals scripts, afbeeldingen of API's, kunnen de laadtijden van een pagina vertragen, vooral op netwerken met hoge latentie of beperkte bandbreedte.
+- Door deze problemen aan te pakken en browserfuncties te optimaliseren, kunnen de prestaties van een website worden verbeterd en een betere gebruikerservaring worden geboden.
